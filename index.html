@@ -2,37 +2,36 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Xe Ghép Quảng Ngãi - Đà Nẵng | 0986 622 509</title>
+<title>Xe Ghép Quảng Ngãi - Đà Nẵng | Hotline 0986 622 509</title>
 
-<meta name="description" content="Xe Ghép Quảng Ngãi - Đà Nẵng. Đón tận nơi, xe 5 chỗ và 7 chỗ, hoạt động 24/7, giá từ 250.000đ.">
+<meta name="description" content="Xe Ghép Quảng Ngãi Đà Nẵng. Đưa đón tận nơi, xe 5 chỗ, 7 chỗ, sân bay Đà Nẵng, ga tàu, bệnh viện. Hotline 0986 622 509">
 
 <style>
+
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial,sans-serif;
+font-family:Segoe UI,sans-serif;
 }
 
 body{
-background:#f5f6fa;
+background:#f6f8fb;
 color:#222;
-line-height:1.6;
 }
 
 header{
-background:#e60000;
-color:white;
-padding:15px;
+background:#d60000;
 position:sticky;
 top:0;
 z-index:999;
+box-shadow:0 3px 10px rgba(0,0,0,.2);
 }
 
 .container{
-width:90%;
+width:92%;
 max-width:1200px;
 margin:auto;
 }
@@ -41,121 +40,172 @@ nav{
 display:flex;
 justify-content:space-between;
 align-items:center;
+padding:15px 0;
 }
 
 .logo{
-font-size:28px;
-font-weight:bold;
+color:#fff;
+font-size:26px;
+font-weight:700;
 }
 
 .menu a{
-color:#fff;
+color:white;
 text-decoration:none;
 margin-left:20px;
-font-weight:bold;
+font-weight:600;
 }
 
 .hero{
-background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
-url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600');
+position:relative;
+height:85vh;
+background:url('banner1.jpg');
 background-size:cover;
 background-position:center;
-color:white;
+display:flex;
+align-items:center;
+justify-content:center;
 text-align:center;
-padding:120px 20px;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.55);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+color:white;
+padding:20px;
 }
 
 .hero h1{
-font-size:52px;
-margin-bottom:20px;
+font-size:60px;
+margin-bottom:15px;
 }
 
 .hero p{
-font-size:22px;
+font-size:24px;
 margin-bottom:20px;
 }
 
 .hotline{
-font-size:34px;
+font-size:42px;
 font-weight:bold;
-color:#ffd700;
-margin:20px 0;
+color:#ffd600;
+margin:25px 0;
 }
 
 .btn{
 display:inline-block;
-padding:15px 35px;
+padding:14px 35px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+margin:8px;
+}
+
+.call{
 background:#ffcc00;
 color:#000;
-font-weight:bold;
-text-decoration:none;
-border-radius:50px;
+}
+
+.zalo{
+background:#0068ff;
+color:#fff;
 }
 
 .section{
-padding:70px 20px;
+padding:80px 0;
 }
 
 .title{
 text-align:center;
-margin-bottom:40px;
-font-size:36px;
-color:#e60000;
+margin-bottom:50px;
+font-size:38px;
+color:#d60000;
 }
 
 .grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
+gap:25px;
 }
 
 .card{
 background:white;
 padding:25px;
-border-radius:15px;
-box-shadow:0 2px 10px rgba(0,0,0,.1);
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
 }
 
 .card h3{
-color:#e60000;
 margin-bottom:10px;
+color:#d60000;
+}
+
+.routes{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.routes li{
+padding:12px;
+font-size:18px;
 }
 
 .price{
-background:white;
-padding:30px;
-border-radius:15px;
-text-align:center;
-box-shadow:0 2px 10px rgba(0,0,0,.1);
-}
-
-.price h3{
-color:#e60000;
-font-size:32px;
-margin-bottom:15px;
-}
-
-.price-box{
 display:flex;
-justify-content:center;
 gap:20px;
+justify-content:center;
 flex-wrap:wrap;
 }
 
-.price-item{
+.price-box{
 background:#0d6efd;
 color:white;
-padding:20px;
-border-radius:10px;
-width:250px;
+padding:30px;
+border-radius:20px;
+width:280px;
+text-align:center;
 }
 
-.price-item h4{
-font-size:30px;
+.price-box h3{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.review{
+background:white;
+padding:25px;
+border-left:5px solid #ffcc00;
+margin-bottom:15px;
+border-radius:10px;
 }
 
 .contact{
-background:#e60000;
+background:#d60000;
 color:white;
 text-align:center;
 padding:70px 20px;
@@ -167,9 +217,9 @@ margin-bottom:20px;
 }
 
 .phone{
-font-size:40px;
+font-size:38px;
 font-weight:bold;
-color:#ffd700;
+color:#ffd600;
 }
 
 footer{
@@ -179,45 +229,52 @@ text-align:center;
 padding:20px;
 }
 
-.float-phone,
-.float-zalo{
+.float-phone{
 position:fixed;
 right:20px;
+bottom:90px;
+background:#e60000;
+color:white;
 width:60px;
 height:60px;
 border-radius:50%;
 display:flex;
-align-items:center;
 justify-content:center;
-font-size:28px;
+align-items:center;
 text-decoration:none;
-z-index:1000;
-}
-
-.float-phone{
-bottom:90px;
-background:#e60000;
-color:white;
+font-size:28px;
+z-index:999;
 }
 
 .float-zalo{
+position:fixed;
+right:20px;
 bottom:20px;
 background:#0068ff;
 color:white;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
+font-weight:bold;
+z-index:999;
 }
 
 @media(max-width:768px){
 
 .hero h1{
-font-size:34px;
+font-size:32px;
 }
 
 .hotline{
-font-size:26px;
+font-size:28px;
 }
 
-.phone{
-font-size:28px;
+.gallery{
+grid-template-columns:1fr;
 }
 
 .menu{
@@ -225,6 +282,7 @@ display:none;
 }
 
 }
+
 </style>
 </head>
 
@@ -232,71 +290,108 @@ display:none;
 
 <header>
 <div class="container">
+
 <nav>
 <div class="logo">🚐 XE GHÉP QUẢNG NGÃI</div>
+
 <div class="menu">
 <a href="#dichvu">Dịch vụ</a>
 <a href="#gia">Giá vé</a>
 <a href="#lienhe">Liên hệ</a>
 </div>
+
 </nav>
+
 </div>
 </header>
 
 <section class="hero">
 
-<h1>XE GHÉP QUẢNG NGÃI ⇄ ĐÀ NẴNG</h1>
+<div class="overlay"></div>
 
-<p>Đón tận nơi • Không trung chuyển • Xe đời mới • Hoạt động 24/7</p>
+<div class="hero-content">
+
+<h1>XE GHÉP QUẢNG NGÃI - ĐÀ NẴNG</h1>
+
+<p>Đón tận nơi • Xe 5/7 chỗ • Không trung chuyển</p>
 
 <div class="hotline">
-☎ 0986 622 509<br>
-☎ 0797 377 181
+0986 622 509<br>
+0797 377 181
 </div>
 
-<a href="tel:0986622509" class="btn">
-GỌI ĐẶT XE NGAY
+<a class="btn call" href="tel:0986622509">
+📞 GỌI NGAY
 </a>
+
+<a class="btn zalo" href="https://zalo.me/0986622509">
+💬 ZALO
+</a>
+
+</div>
 
 </section>
 
 <section class="section" id="dichvu">
 
-<h2 class="title">DỊCH VỤ NỔI BẬT</h2>
-
 <div class="container">
+
+<h2 class="title">
+DỊCH VỤ CỦA CHÚNG TÔI
+</h2>
 
 <div class="grid">
 
 <div class="card">
 <h3>🚗 Xe 5 Chỗ - 7 Chỗ</h3>
-<p>Xe đời mới, sạch sẽ, rộng rãi.</p>
+<p>Xe đời mới, sạch sẽ, tiện nghi.</p>
 </div>
 
 <div class="card">
-<h3>📍 Đón Tận Nơi</h3>
-<p>Đón và trả khách tại địa chỉ yêu cầu.</p>
+<h3>✈ Đưa Đón Sân Bay</h3>
+<p>Sân bay Đà Nẵng nhanh chóng và đúng giờ.</p>
 </div>
 
 <div class="card">
-<h3>✈ Đi Sân Bay</h3>
-<p>Sân bay Đà Nẵng, ga tàu, bệnh viện.</p>
+<h3>🏥 Khám Bệnh</h3>
+<p>Đưa đón bệnh viện theo yêu cầu.</p>
 </div>
 
 <div class="card">
-<h3>🕒 Phục Vụ 24/7</h3>
-<p>Hoạt động tất cả các ngày trong tuần.</p>
+<h3>🚄 Ga Tàu</h3>
+<p>Đón trả ga tàu tận nơi.</p>
 </div>
 
 <div class="card">
-<h3>💰 Ghép Khách Tiết Kiệm</h3>
-<p>Giá hợp lý, đi nhanh, đúng giờ.</p>
+<h3>🏖 Đi Du Lịch</h3>
+<p>Thuận tiện cho gia đình và nhóm bạn.</p>
 </div>
 
 <div class="card">
-<h3>✅ Bao Xe Riêng</h3>
-<p>Phục vụ khách gia đình và công tác.</p>
+<h3>🕐 Phục Vụ 24/7</h3>
+<p>Hoạt động tất cả ngày lễ và cuối tuần.</p>
 </div>
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="title">TUYẾN ĐƯỜNG PHỤC VỤ</h2>
+
+<div class="routes">
+
+<ul>
+<li>✅ Quảng Ngãi ⇄ Đà Nẵng</li>
+<li>✅ Quảng Ngãi ⇄ Sân Bay Đà Nẵng</li>
+<li>✅ Quảng Ngãi ⇄ Ga Tàu Đà Nẵng</li>
+<li>✅ Quảng Ngãi ⇄ Bệnh Viện Đà Nẵng</li>
+<li>✅ Đón trả tận nhà theo yêu cầu</li>
+</ul>
 
 </div>
 
@@ -305,23 +400,19 @@ GỌI ĐẶT XE NGAY
 
 <section class="section" id="gia">
 
-<h2 class="title">BẢNG GIÁ THAM KHẢO</h2>
-
 <div class="container">
+
+<h2 class="title">BẢNG GIÁ THAM KHẢO</h2>
 
 <div class="price">
 
-<h3>Quảng Ngãi ⇄ Đà Nẵng</h3>
-
 <div class="price-box">
-
-<div class="price-item">
-<h4>250K</h4>
+<h3>250K</h3>
 <p>Quốc Lộ / Vé</p>
 </div>
 
-<div class="price-item">
-<h4>300K</h4>
+<div class="price-box">
+<h3>300K</h3>
 <p>Cao Tốc / Vé</p>
 </div>
 
@@ -329,38 +420,72 @@ GỌI ĐẶT XE NGAY
 
 </div>
 
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="title">HÌNH ẢNH DỊCH VỤ</h2>
+
+<div class="gallery">
+<img src="banner1.jpg.jpg">
+<img src="banner2.jpg.jpg">
 </div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="title">ĐÁNH GIÁ KHÁCH HÀNG</h2>
+
+<div class="review">
+⭐⭐⭐⭐⭐ Xe sạch sẽ, tài xế nhiệt tình và đúng giờ.
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐ Đi sân bay rất thuận tiện, giá hợp lý.
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐ Đón đúng địa điểm, hỗ trợ khách 24/7.
+</div>
+
+</div>
+
 </section>
 
 <section class="contact" id="lienhe">
 
 <h2>LIÊN HỆ ĐẶT XE</h2>
 
-<div class="phone">
-0986 622 509
-</div>
+<div class="phone">0986 622 509</div>
 
-<div class="phone">
-0797 377 181
-</div>
+<div class="phone">0797 377 181</div>
 
 <br>
 
-<a class="btn" href="tel:0986622509">
-GỌI NGAY
+<a class="btn call" href="tel:0986622509">
+📞 ĐẶT XE NGAY
 </a>
 
 </section>
 
 <footer>
-© 2026 Xe Ghép Quảng Ngãi - Đà Nẵng | Hỗ trợ 24/7
+
+© Xe Ghép Quảng Ngãi - Đà Nẵng | Hotline: 0986 622 509
+
 </footer>
 
-<a class="float-phone" href="tel:0986622509">
+<a href="tel:0986622509" class="float-phone">
 ☎
 </a>
 
-<a class="float-zalo" href="https://zalo.me/0986622509">
+<a href="https://zalo.me/0986622509" class="float-zalo">
 Z
 </a>
 
